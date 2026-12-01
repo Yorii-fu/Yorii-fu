@@ -1,6 +1,6 @@
   <p align ="left">
     
-  ![](https://komarev.com/ghpvc/?username=Yorii-fu&label=Funky_viewers&color=648DB3)
+  ![](https://komarev.com/ghpvc/?username=Yorii-fu&label=Funky_viewers&color=FF9A00)
   
   </p>
 <div align="center">
@@ -12,10 +12,10 @@
   </div>
    <div>
   <p align="center">
-    <a href="https://yoriirian.atabook.org/"><img src="https://img.shields.io/badge/新book-36C2CE?style=flat"></a>
-    <a href="https://linktr.ee/Yorifuu"><img src="https://img.shields.io/badge/⸙_Linktree-36C2CE?style=flat"></a>
-    <a href="https://yoriaannz.straw.page/"><img src="https://img.shields.io/badge/シ_Strawpage-36C2CE?style=flat"></a>
-    <a href="https://en.pronouns.page/@Yorii-fu"><img src="https://img.shields.io/badge/•ᴗ•_Pronouns-36C2CE?style=flat"></a>
+    <a href="https://yoriirian.atabook.org/"><img src="https://img.shields.io/badge/新book-F5C46B?style=flat"></a>
+    <a href="https://linktr.ee/Yorifuu"><img src="https://img.shields.io/badge/⸙_Linktree-F5C46B?style=flat"></a>
+    <a href="https://yoriaannz.straw.page/"><img src="https://img.shields.io/badge/シ_Strawpage-F5C46B?style=flat"></a>
+    <a href="https://en.pronouns.page/@Yorii-fu"><img src="https://img.shields.io/badge/•ᴗ•_Pronouns-F5C46B?style=flat"></a>
   </p>
   </div>
  <div>
