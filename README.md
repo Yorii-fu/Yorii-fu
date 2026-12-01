@@ -4,7 +4,7 @@
   
   </p>
 <div align="center">
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/ed764784-905b-42ef-9d49-082a60baa36c" />
+<img width="600" height="600" alt="1000172897" src="https://github.com/user-attachments/assets/d231d61e-9581-49c0-8621-a1a7d272e538" />
 </div>
 <br clear="all" />
   <div>
