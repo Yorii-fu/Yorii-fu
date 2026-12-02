@@ -4,7 +4,7 @@
   
   </p>
 
-   <p align="center"> $\color{#B2D8CE}I\ \color{#B2D8CE}l\color{#B2D8CE}i\color{#648DB3}k\color{#648DB3}e\ \color{#648DB3}c\color{#5459AC}h\color{#522258}e\color{#8C3061}e\color{#8C3061}s\color{#8C3061}e.$ </p>
+   <p align="center"> $\color{#FFE8B4}I\ \color{#E68457}l\color{#E68457}i\color{#AA1C41}k\color{#AA1C41}e\ \color{#FF5A5A}c\color{#FF8B5A}h\color{#FFA95A}e\color{#FFD45A}e\color{#8C3061}s\color{#8C3061}e$ </p>
    
 <div align="center">
 <img width="400" height="400" alt="1000172897" src="https://github.com/user-attachments/assets/d231d61e-9581-49c0-8621-a1a7d272e538" />
