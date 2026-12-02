@@ -4,7 +4,7 @@
   
   </p>
 
-   <p align="center">✦ $\color{#B2D8CE}I \ \color{#B2D8CE}l\color{#B2D8CE}i\color{#648DB3}k\color{#648DB3} \ \color{#648DB3}e \ \color{#8C3061c\color{#8C3061}h\color{#8C3061}e\color{#8C3061}e\color{#C63C51}s\color{#C63C51}e.$ </p>
+  <p align="center">✦ $I\color{#B2D8CE}\ \lcolor{#648DB3}i\color{#5459AC}k\color{#522258}l \ \color{#8C3061}a\color{#8C3061}r\color{#8C3061}e \ \color{#8C3061}o\color{#C63C51}n\color{#C63C51}e.$ </p>
    
 <div align="center">
 <img width="400" height="400" alt="1000172897" src="https://github.com/user-attachments/assets/d231d61e-9581-49c0-8621-a1a7d272e538" />
