@@ -1,6 +1,6 @@
   <p align ="left">
     
-  <img width="30" height="23" alt="Image" src="https://github.com/user-attachments/assets/05e8b136-c510-45ea-8c01-6cc220090794" /> ![](https://komarev.com/ghpvc/?username=Yorii-fu&label=Funky_viewers&color=FF9A00)
+ ![](https://komarev.com/ghpvc/?username=Yorii-fu&label=Funky_viewers&color=FF9A00)
   
   </p>
 
