@@ -23,6 +23,6 @@
   </div>
  <div>
   <p align="center"><sub><small>
-   ———— Care to sign my atabook and Strawpage along the way? (. ❛ ᴗ ❛.)</p></small></sub></p>
+  <img width="30" height="23" alt="Image" src="https://github.com/user-attachments/assets/05e8b136-c510-45ea-8c01-6cc220090794" /> ———— Care to sign my atabook and Strawpage along the way? (. ❛ ᴗ ❛.)</p></small></sub></p>
  </div>
 
