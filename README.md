@@ -29,7 +29,7 @@
  <div align="center">
 <details>
   <summary>Nominations ^^</summary>
-  $\color{#FFE8B4}Pt's Kento Nanami
+  $\color{#FFE8B4}Pt's Kento Nanami$
 
   @ptfandom
 </details>
