@@ -29,7 +29,7 @@
  <div align="center">
 <details>
   <summary>Nominations ^^</summary>
-  $\color{#FFE8B4}Ponytown's\\color{#FFE8B4}Kento Nanami$
+  $\color{#FFE8B4}Ponytown's\$  $\color{#FFE8B4}Kento Nanami$
   
 </details>
 </div>
