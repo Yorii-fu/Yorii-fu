@@ -26,9 +26,10 @@
  ———— Care to sign my atabook and Strawpage along the way? (. ❛ ᴗ ❛.)</p></small></sub></p>
  </div>
  
+ <p align="center">
 <details>
   <summary>Nominations ^^</summary>
+  $\color{#FFE8B4}Po\ \color{#FF8B5A}ny\color{#E68457}town's\color{#FF5A5A}Kento\color{#AA1C41}Nanami$
   
-  Write your hidden text, links, or images here! Make sure to leave a blank line after the closing summary tag if you want to use Markdown formatting.
 </details>
-
+</p>
