@@ -25,14 +25,3 @@
   <p align="center"><sub><small>
  ———— Care to sign my atabook and Strawpage along the way? (. ❛ ᴗ ❛.)</p></small></sub></p>
  </div>
- 
- <div align="center">
-<details>
-<p><sub><small>
-  <summary>Nominations ^^</summary>
-  $\color{#FFE8B4}Pt's Kento Nanami$
-
-  @ptfandom
-  </p></small></sub>
-</details>
-</div>
