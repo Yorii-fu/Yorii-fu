@@ -25,4 +25,10 @@
   <p align="center"><sub><small>
  ———— Care to sign my atabook and Strawpage along the way? (. ❛ ᴗ ❛.)</p></small></sub></p>
  </div>
+ 
+<details>
+  <summary>Nominations ^^</summary>
+  
+  Write your hidden text, links, or images here! Make sure to leave a blank line after the closing summary tag if you want to use Markdown formatting.
+</details>
 
