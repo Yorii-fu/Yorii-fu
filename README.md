@@ -26,10 +26,10 @@
  ———— Care to sign my atabook and Strawpage along the way? (. ❛ ᴗ ❛.)</p></small></sub></p>
  </div>
  
- <p align="center">
+ <div align="center">
 <details>
   <summary>Nominations ^^</summary>
-  $\color{#FFE8B4}Ponytown's Kento Nanami$
+  $\color{#FFE8B4}Ponytown's\\color{#FFE8B4}Kento Nanami$
   
 </details>
-</p>
+</div>
