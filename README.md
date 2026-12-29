@@ -31,7 +31,7 @@
 <details>
   <summary><sub>Awards and titles (ˉ﹃ˉ)</sub></summary>
   <br>
-  <p> $\color{#FFA95A}Ponytown's\ \color{#FFA95A}Kento\ \color{#FFA95A}Nanami$ </p>
+  <p> $\color{#FFA95A}→Ponytown's\ \color{#FFA95A}Kento\ \color{#FFA95A}Nanami$ </p>
   <sub><a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> </sub>
 </details>
 
