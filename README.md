@@ -25,3 +25,14 @@
   <p align="center"><sub><small>
  ———— Care to sign my atabook and Strawpage along the way? (. ❛ ᴗ ❛.)</p></small></sub></p>
  </div>
+
+<div align="center">
+
+<details>
+  <summary><sub>Awards and titles (ˉ﹃ˉ)</sub></summary>
+  <br>
+  <p> $\color{#FFA95A}Ponytown's\ \color{#FFA95A}Kento\ \color{#FFA95A}Nanami$ </p>
+  <sub>@spectralsanctuary &nbsp;·&nbsp; <a href="https://example.com">atabook</a> &nbsp;·&nbsp; <a href="https://example.com">Strawpage</a></sub>
+</details>
+
+</div>
