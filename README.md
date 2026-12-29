@@ -31,7 +31,7 @@
 <details>
   <summary><sub>Awards and titles (ˉ﹃ˉ)</sub></summary>
   <br>
-  <p> $\color{#FFE8B4}Ponytown's\ \color{##FFE8B4}Nanami,\ \color{#FFA95}Shiu,\ \color{#AA1C41}and Dante S$ </p>
+  <p> $\color{#FFE8B4}Ponytown's\ \color{#FFE8B4}Nanami,\ \color{#FF8B5A}Shiu,\ \color{#FFE8B4}and\ \color{#AA1C41}Dante S$ </p>
   <sub><a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a>, <a href="https://github.com/pt-everypony">@pt-everypony</a>, <a href="https://github.com/pt-fandom">@pt-fandom</a></sub>
 </details>
 
