@@ -31,16 +31,8 @@
 <details>
   <summary><sub>Awards and titles (ˉ﹃ˉ)</sub></summary>
   <br>
-  <p> $\color{#FFE8B4}→Ponytown's\ \color{##FFE8B4}Kento\ \color{#FFE8B4}Nanami$ </p>
-  <sub><a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> </sub>
-
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <p> $\color{#FFA95A}→Ponytown's\ \color{#FFA95A}Shiu\ \color{#FFA95A}Kong$ </p>
-  <sub><a href="https://github.com/pt-everypony">@pt-everypony</a></sub>
-
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <p> $\color{#AA1C41}→Ponytown's\ \color{#AA1C41}Dante\ \color{#AA1C41}Sparda$ </p>
-  <sub><a href="https://github.com/pt-fandom">@pt-fandom</a></sub>
+  <p> $\color{#FFE8B4}Ponytown's\ \color{##FFE8B4}Nanami,\ \color{#FFA95}Shiu,\ \color{#AA1C41}and Dante S$ </p>
+  <sub><a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a>, <a href="https://github.com/pt-everypony">@pt-everypony</a>, <a href="https://github.com/pt-fandom">@pt-fandom</a></sub>
 </details>
 
 </div>
