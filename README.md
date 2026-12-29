@@ -33,9 +33,10 @@
   <br>
   <p> $\color{#FFE8B4}→Ponytown's\ \color{##FFE8B4}Kento\ \color{#FFE8B4}Nanami$ </p>
   <sub><a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> </sub>
-  <div>
+
+  &nbsp;·&nbsp;&nbsp;·&nbsp;&nbsp;·&nbsp;
   <p> $\color{#FFA95A}→Ponytown's\ \color{#FFA95A}Shiu\ \color{#FFA95A}Kong$ </p>
-  <a href="https://github.com/pt-everypony">@pt-everypony</a></div>
+  <sub><a href="https://github.com/pt-everypony">@pt-everypony</a></sub>
 </details>
 
 </div>
